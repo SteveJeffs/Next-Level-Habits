@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="The Next Level Habits Reward Wheel. Complet your habits, earn spins, win your own prizes.">
+        <title>Habit Wheel | Next Level Habits</title>
+        
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+        <link rel="stylesheet" href="styles.css">
+    </head>
+<body>
+
+  <nav>
+    <div class="nav-logo">
+      <span class="logo-main">Next Level Habits</span>
+      <span class="logo-sub">Steve Jeffs Coaching</span>
+    </div>
+    <div class="nav-links">
+      <a href="index.html">About</a>
+      <a href="index.html">Coaching</a>
+      <a href="wheel.html">Habit wheel</a>
+      <a href="index.html">Blog</a>
+      <a href="index.html">Book a call</a>
+    </div>
+  </nav>
+
+  <main class="wheel-page">
+    <section class="wheel-hero">
+        <span class="hero-eyebrow">Habits · Rewards · Results</span>
+        <h1>Your habit reward wheel</h1>
+        <p>Tick off your habits to earn spins. Set your own prizes. the rest is up to the wheel</p>
+    </section>
+
+    <section class="wheel-app">
+        <div class="wheel-container">
+
+            <div class="habits-panel">
+                <div class="panel-header">
+                <h2>Today's Habits</h2>
+                <button class="edit-btn" id="edit-habits-btn">
+                    <i class="ti ti-edit"></i> Edit
+                </button>
+                </div>
+                <div id="habit-list"></div>
+                <div class="spins-earned">
+                <span class="spins-label">Spins earned</span>
+                <span id="spins-count">0</span>
+                </div>
+            </div>
+
+            <div class="wheel-panel">
+                <div class="wheel-wrap">
+                <div class="wheel-pointer">▼</div>
+                <canvas id="wheel" width="280" height="280"></canvas>
+                </div>
+                <button class="btn-primary" id="spin-btn">Spin the wheel</button>
+                <div class="result-box" id="result-box">
+                    <p id="result-text">complete a habit to earn a spin</p>
+                </div>
+            </div>
+
+            <div class="prizes-panel">
+                <div class="panel-header">
+                <h2>Your Prizes</h2>
+                <button class="edit-btn" id="edit-prizes-btn">
+                    <i class="ti ti-edit"></i> Edit
+                </button>
+                </div>
+                <div id="prize-list"></div>
+                <div class="pct-total-bar" id="pct-total-bar" style="display:none;">
+                    Total: <span id="pct-total">100%</span>
+                </div>
+                <div class="prize-actions" id="prize-actions" style="display:none;">
+                <button class="btn-add" id="add-prize">+ Add Reward</button>
+            </div>
+            <div class="wins-section" id="wins-section" style="display:none;">
+                <div class="wins-header">Today's Wins</div>
+                <div id="wins-list"></div>
+            </div>
+        </div>
+    </section>
+  </main>
+
+<footer>
+    <div class="footer-brand">
+        <span class="footer-name">Next Level Habits</span>
+        <span class="footer-sub">Steve Jeffs Coaching · stevejeffscoaching.com</span>
+    </div>
+    <div class="footer-links">
+        <a href="#">Privacy</a>
+        <a href="#">Skool community</a>
+        <a href="#">Instagram</a>
+        <a href="#">YouTube</a>
+    </div>
+</footer>
+<script src="wheel.js"></script>
+</body>
+</html>
