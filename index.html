@@ -5,8 +5,8 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <meta name="description" content="Next Level Habits - Habit coaching for busy people who want to improve their lifestyle. Free community, group coaching and 1-1 packages with Steve ">
         <meta name="author" content="Steve Jeffs">
-        <meta property="og:title"> content="Next Level Habits | Steve Jeffs Coaching">
-        <meta name="twitter:card"> content="summary_large_image">
+        <meta property="og:title" content="Next Level Habits | Steve Jeffs Coaching">
+        <meta name="twitter:card" content="summary_large_image">
         <title>Next Level Habits│Steve Jeffs Coaching</title>
        
         <link rel="stylesheet" href="styles.css">
@@ -20,13 +20,18 @@
                 <span class="logo-main">Next Level Habits</span>
                 <span class="logo-sub">Steve Jeffs Coaching</span>
             </div>
-            <div class="nav-links">
+            <div class="nav-links" id="nav-links">
                 <a href="#">About</a>
                 <a href="#">Coaching</a>
                 <a href="wheel.html">Habit Wheel</a>
                 <a href="#">Blog</a>
                 <a href="#">Book a call</a>
             </div>
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
         </nav>
 
         <section class="hero">
@@ -171,5 +176,20 @@
             <a href="#">YouTube</a>
         </div>
 </footer>
+
+<script>
+    document.getElementById('hamburger').addEventListener('click', function() {
+        const navLinks = document.getElementById('nav-links');
+        navLinks.classList.toggle('open');
+    });
+
+    document.querySelectorAll('.nav-links a').forEach(function(link) {
+        link.addEventListener('click', function() {
+            document.getElementById('nav-links').classList.remove('open');
+        });
+    });
+
+</script>
+
     </body>
 </html>
