@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="About Steve Jeffs - The story behind Next Level Habits and why he became coach.">
+        <meta property="og:title" content="About Steve | Next Level Habits">
+        <meta name="twitter:card" content="summary_large_image">
+        <title>About Steve | Next Level Habits</title>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+
+        <nav>
+            <div class="nav-logo">
+                <span class="logo-main">Next Level Habits</span>
+                <span class="logo-sub">Steve Jeffs Coaching</span>
+            </div>
+            <div class="nav-links" id="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="#">Coaching</a>
+                <a href="wheel.html">Habit Wheel</a>
+                <a href="#">Blog</a>
+                <a href="#">Contact</a>
+            </div>
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+
+        <section class="about-hero">
+            <span class="hero-eyebrow">My Story</span>
+            <h1>I know exactly how you feel.<br><span class="hero-highlight">Because I felt it too.</span></h1>
+        </section>
+
+        <section class="about-content">
+            <div class="about-grid">
+
+                <div class="about-text">
+                    <div class="about-block">
+                        <h2>Nine years ago I was stuck</h2>
+                        <p>I was working hard, putting everything I had into my work and my life, but I always felt behind. Like success was happening to other people and no matter how much effort I put in, I just couldn't get there. I started telling myself I was average, that this was just my level, and over time that became the story I believed about myself.</p>
+                    </div>
+
+                    <div class="about-block">
+                        <h2>Then everything changed</h2>
+                        <p>One day I decided to listen to a self development book and from then onwards I threw myself head first into improving myself. Books, podcasts, videos, courses — I consumed everything I could get my hands on for years. Hundreds of hours of content. And if I'm being honest with you, almost none of it changed my life at first. Not because the information was wrong, but because I wasn't actually doing anything with it. I was learning without acting, consuming without changing.</p>
+                        <p>The moment I started turning what I'd learned into real daily habits, everything in my life began to shift. My energy, my focus and my results all improved in ways that actually stuck around rather than fading after a few weeks like every other attempt before it.</p>
+                    </div>
+
+                                        <div class="about-block">
+                        <h2>How I started coaching.</h2>
+                        <p>I started sharing what I'd learned with friends and family who were going through their own struggles, helping them work through whatever they were dealing with and putting habits in place to move forward. Word spread and before long I was helping anyone who needed it. That's when I realised this wasn't just something I enjoyed — it was something I was meant to do. So I made it official and Next Level Habits was born.</p>
+                    </div>
+
+                    <div class="about-block">
+                        <h2>Who I work with.</h2>
+                        <p>I only work with people who are ready to make real changes right now. Not people who are thinking about it or waiting for the right moment to come along. If you're still exploring and looking for inspiration, my free content and community are a great place to start. But if you're done with the cycle of starting over and you're ready to actually build something that lasts — that's exactly who I created this for.</p>
+                        <a href="#" class="btn-primary">Work with Steve</a>
+                    </div>
+                </div>
+                
+                <div class="about-sidebar">
+                    <div class="about-stat-card">
+                        <span class="about-stat-num">9</span>
+                        <span class="about-stat-label">Years of self development</span>
+                    </div>
+                    <div class="about-stat-card">
+                        <span class="about-stat-num">100+</span>
+                        <span class="about-stat-label">Books and courses consumed</span>
+                    </div>
+                    <div class="about-stat-card">
+                        <span class="about-stat-num">4</span>
+                        <span class="about-stat-label">Years coaching others</span>
+                    </div>
+                    <div class="about-belief">
+                        <div class="about-belief-icon"><i class="ti ti-moon"></i></div>
+                        <div>
+                            <div class="about-belief-title">The most underrated habit</div>
+                            <div class="about-belief-text">Sleep. Fix your sleep and everything else becomes easier. It's the foundation the whole system is built on and the one nobody talks about enough.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>        
+        </section>
+
+        <section class="about-cta">
+            <h2>Ready to stop starting over?</h2>
+            <p>If you're done with the cycle and ready to act now, let's talk</p>
+            <a href="#" class="btn-primary">Book a free discovery call</a>
+            </section>
+
+        <footer>
+            <div class="footer-brand">
+            <span class="footer-name">Next Level Habits</span>
+            <span class="footer-sub">Steve Jeffs Coaching · stevejeffscoaching@hotmail.com</span>
+                </div>
+                <div class="footer-links">
+                    <a href="#">Privacy</a>
+                    <a href="#">Skool Community</a>
+                    <a href="#">Instagram</a>
+                    <a href="#">YouTube</a>
+               </div>
+        </footer>
+
+        <script>
+            document.getElementById('hamburger').addEventListener('click', function() {
+                const navLinks = document.getElementById('nav-links');
+                navLinks.classList.toggle('open');
+            });
+
+            document.querySelectorAll('.nav-links a').forEach(function(link) {
+                link.addEventListener('click', function() {
+                    document.getElementById('nav-links').classList.remove('open');
+                });
+            });
+        </script>
+    </body>
+    </html>
